@@ -1,0 +1,6 @@
+{
+  "name": "CareerPulse",
+  "description": "Intelligent company research, career page matching, job application assistant, and Gmail draft generator with original resume attachment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
